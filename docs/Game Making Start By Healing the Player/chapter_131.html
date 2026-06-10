@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chapter_131</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle">🌙</button>
+    <div class="container">
+        
+            <div class="nav"><a href="index.html">← Table of Contents</a></div>
+            <h1>chapter_131</h1>
+            <p>Author's Note on Release</p>
+<p>Author's Note on Release</p>
+<p>Mwah…… The book has gone on sale today. I'm not good at speeches, so to make a long story short……</p>
+<p>How far a book can go depends entirely on subscriptions. I hope everyone can show their support.</p>
+<p>Since the beginning of this novel, I’m deeply grateful for all your votes and rewards.</p>
+<p>The final update will be released around 6 p.m. Because I don’t have any saved drafts (crying), I’ll write as much as I can manage, but it won’t be less than ten thousand characters.</p>
+<p>As for extra updates: the current收藏 (collection count) is 20,000. Starting from zero, every additional 200 average subscriptions will trigger one extra chapter. Additionally, donations have produced one Alliance Master, granting one extra chapter. The total donation amount has reached 120,000 points—each 10,000 points count as one extra chapter, totaling 12 extra chapters.</p>
+<p>Of course, I won’t release them all at once. With a guaranteed pull of at least two extra updates, I’ll release the rest gradually over time.</p>
+<p>Finally, thank you to all my readers, and special thanks to my editor, Niqiu.</p>
+<p>That’s it, mwah (sound of a kiss, an affectionate sign-off)! I hope you’ll support legitimate subscriptions.</p>
+<p>(End of Chapter)&lt;<END_OF_CHAPTER>&gt;</p>
+            <div class="nav">
+                <a href="chapter_130.html">← Previous</a>
+                <a href="chapter_132.html">Next →</a>
+            </div>
+            
+    </div>
+    
+<script>
+    const toggleButton = document.getElementById('theme-toggle');
+    const currentTheme = localStorage.getItem('theme');
+    if (currentTheme) {
+        document.documentElement.setAttribute('data-theme', currentTheme);
+        toggleButton.textContent = currentTheme === 'dark' ? '☀️' : '🌙';
+    }
+    toggleButton.addEventListener('click', () => {
+        let theme = document.documentElement.getAttribute('data-theme');
+        if (theme === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'light');
+            localStorage.setItem('theme', 'light');
+            toggleButton.textContent = '🌙';
+        } else {
+            document.documentElement.setAttribute('data-theme', 'dark');
+            localStorage.setItem('theme', 'dark');
+            toggleButton.textContent = '☀️';
+        }
+    });
+</script>
+
+</body>
+</html>
